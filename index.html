@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed Sami | مونتاج فيديوهات</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+   <link rel="stylesheet" href="sttyle.css">
+</head>
+<body data-theme="light">
+    <!-- زر تبديل الوضع الليلي/النهاري -->
+    <button class="theme-toggle" onclick="toggleTheme()">
+        <i class="fas fa-moon"></i>
+        <span>الوضع الليلي</span>
+    </button>
+
+    <!-- زر تبديل اللغة -->
+    <a href="?lang=en" class="lang-toggle">English</a>
+
+    <!-- زر العودة للأعلى -->
+    <button class="back-to-top" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- الهيدر -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <h1>Ahmed Sami</h1>
+                <h2>Video Editor & Motion Designer</h2>
+                <p>أحول أفكارك إلى فيديوهات إبداعية تجذب المشاهدين وتزيد من تفاعل جمهورك</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- من أنا -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">من أنا</h2>
+            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <p style="font-size: 1.2rem; color: var(--text-secondary); margin-bottom: 20px;">
+                    مونتير فيديوهات محترف متخصص في إنشاء محتوى سريع وجذاب لمنصات التواصل الاجتماعي
+                </p>
+                <p style="color: var(--text-secondary);">
+                    أتميز في مونتاج فيديوهات اليوتيوب، الريلز، والمحتوى الترويجي. هدفي هو مساعدتك في بناء علامتك التجارية من خلال فيديوهات احترافية تترك انطباعاً قوياً لدى جمهورك
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- الريلز (المقاطع القصيرة) -->
+    <section style="background: var(--bg-secondary);">
+        <div class="container">
+            <h2 class="section-title">أحدث الريلز</h2>
+            <div class="reels-grid">
+                <!-- الفيديوهات هنا - ضع مسارات الفيديوهات الخاصة بك -->
+                <div class="reel-item" onclick="openVideo(this)">
+                    <video controls loop muted playsinline>
+                        <source src="D:\Downloads\0214 (1).mp4" type="video/mp4">
+                    </video>
+                    <div class="reel-overlay">
+                        <h4>مونتاج إبداعي</h4>
+                    </div>
+                </div>
+                
+                <div class="reel-item" onclick="openVideo(this)">
+                    <video controls loop muted playsinline>
+                        <source src="D:\Downloads\0224(1).mp4" type="video/mp4">
+                    </video>
+                    <div class="reel-overlay">
+                        <h4>ريلز تفاعلي</h4>
+                    </div>
+                </div>
+                
+                <div class="reel-item" onclick="openVideo(this)">
+                    <video controls loop muted playsinline>
+                        <source src="D:\Downloads\0225 (1).mp4" type="video/mp4">
+                    </video>
+                    <div class="reel-overlay">
+                        <h4>محتوى سريع</h4>
+                    </div>
+                </div>
+                
+                <div class="reel-item" onclick="openVideo(this)">
+                    <video controls loop muted playsinline>
+                        <source src="D:\Downloads\0225.mp4" type="video/mp4">
+                    </video>
+                    <div class="reel-overlay">
+                        <h4>ترند جديد</h4>
+                    </div>
+                </div>
+                
+                <div class="reel-item" onclick="openVideo(this)">
+                    <video controls loop muted playsinline>
+                        <source src="D:\Downloads\6375a189ef581aa109fa218106ab531d_0_36566666.mp4" type="video/mp4">
+                    </video>
+                    <div class="reel-overlay">
+                        <h4>مونتاج احترافي</h4>
+                    </div>
+                </div>
+                
+                <div class="reel-item" onclick="openVideo(this)">
+                    <video controls loop muted playsinline>
+                        <source src="D:\Downloads\6977c1154643954d67951c28ee73df26_1 (1).mp4"type="video/mp4">
+                    </video>
+                    <div class="reel-overlay">
+                        <h4>إعلان مميز</h4>
+                    </div>
+                </div>
+                
+                <div class="reel-item" onclick="openVideo(this)">
+                    <video controls loop muted playsinline>
+                        <source src="D:\Downloads\cv_1.mp4"type="video/mp4">
+                    </video>
+                    <div class="reel-overlay">
+                        <h4>محتوى إبداعي</h4>
+                    </div>
+                </div>
+                           <div class="reel-item" onclick="openVideo(this)">
+                    <video controls loop muted playsinline>
+                        <source src="D:\Downloads\bc81c4138e3cdf82b870617fdbe16fed_1.mp4" type="video/mp4">
+                    </video>
+                    <div class="reel-overlay">
+                        <h4>فيديو ترويجي</h4>
+                    </div>
+                
+                <div class="reel-item" onclick="openVideo(this)">
+                    <video controls loop muted playsinline>
+                        <source src="D:\Downloads\Sequence 01_6.mp4" type="video/mp4">
+                    </video>
+                    <div class="reel-overlay">
+                        <h4>فيديو ترويجي</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- المشاريع الطويلة -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">مشاريع مميزة</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-video">
+                        <video loop muted playsinline>
+                            <source src="videos/project-1.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="project-info">
+                        <h3>مونتاج فيديو طويل</h3>
+                        <p>مونتاج احترافي لفيديو يوتيوب طويل بأسلوب سينمائي</p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-video">
+                        <video loop muted playsinline>
+                            <source src="videos/project-2.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="project-info">
+                        <h3>فيلم قصير</h3>
+                        <p>مونتاج فيلم قصير بمشاهد درامية ومؤثرات بصرية</p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-video">
+                        <video loop muted playsinline>
+                            <source src="videos/cv_1.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="project-info">
+                        <h3>CV Showreel</h3>
+                        <p>عرض مميز للمهارات والخبرات بشكل إبداعي</p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-video">
+                        <video loop muted playsinline>
+                            <source src="videos/Sequence 01_6.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="project-info">
+                        <h3>مشهد سينمائي</h3>
+                        <p>مونتاج مشهد سينمائي بإيقاع درامي</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- طريقة العمل -->
+    <section style="background: var(--bg-secondary);">
+        <div class="container">
+            <h2 class="section-title">كيف أعمل</h2>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <h3>فهم احتياجك</h3>
+                    <p>أستمع لفكرتك وأفهم رسالتك والجمهور المستهدف</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <h3>التخطيط</h3>
+                    <p>أضع خطة محتوى متكاملة تناسب أهدافك</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <h3>المونتاج</h3>
+                    <p>أبدأ بتركيب الفيديو وإضافة المؤثرات والموسيقى</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">04</div>
+                    <h3>التسليم</h3>
+                    <p>أسلمك الفيديو بجودة عالية وجاهز للنشر</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الاتصال -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>دعنا نصنع شيئاً رائعاً معاً</h3>
+                    <p>عندك فكرة أو مشروع؟ تواصل معي الآن وأحول فكرتك إلى فيديو احترافي</p>
+                    
+                    <div class="contact-links">
+                        <a href="https://instagram.com/ahmedediting86" target="_blank" class="contact-link">
+                            <i class="fab fa-instagram"></i>
+                            <span>ahmedediting86</span>
+                        </a>
+                        
+                        <a href="https://wa.me/201027698269" target="_blank" class="contact-link">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>+20 102 769 8269</span>
+                        </a>
+                        
+                        <a href="https://www.facebook.com/profile.php?id=61588372622183" target="_blank" class="contact-link">
+                            <i class="fab fa-facebook"></i>
+                            <span>Ahmed Sami Editing</span>
+                        </a>
+                        
+                        <a href="mailto:ahmedediting86@gmail.com" class="contact-link">
+                            <i class="far fa-envelope"></i>
+                            <span>ahmedediting86@gmail.com</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3 style="margin-bottom: 20px; color: var(--text-primary);">أرسل لي رسالة</h3>
+                    <form id="contactForm" onsubmit="sendMessage(event)">
+                        <div class="form-group">
+                            <input type="text" placeholder="الاسم" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="البريد الإلكتروني" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="الموضوع" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="رسالتك..." required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">إرسال الرسالة</button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- وسائل التواصل الاجتماعية -->
+            <div class="social-links">
+                <a href="https://instagram.com/ahmedediting86" target="_blank" class="social-link">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://wa.me/201027698269" target="_blank" class="social-link">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61588372622183" target="_blank" class="social-link">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="mailto:ahmedediting86@gmail.com" class="social-link">
+                    <i class="far fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer>
+        <div class="container">
+            <p>© 2026 Ahmed Sami - جميع الحقوق محفوظة</p>
+            <p style="margin-top: 10px; font-size: 0.9rem;">مونتاج فيديوهات احترافي | Video Editing</p>
+        </div>
+    </footer>
+
+    <script src="ss.js"></script>
+</body>
+</html>
